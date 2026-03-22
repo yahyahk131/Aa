@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      BF Database Search
+    </title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@heroicons/react@2.0.13/esm/outline/SearchIcon.js" defer="">
+    </script>
+  </head>
+  <body class="font-mono bg-gray-900 text-white flex flex-col justify-center items-center min-h-screen">
+    <header class="mb-6 text-center">
+      <h1 class="text-2xl font-bold">
+        BF Database Search
+      </h1>
+    </header>
+    <main class="w-full max-w-md px-4">
+      <form id="searchForm" class="flex items-center">
+        <div class="relative flex-grow">
+          <input id="usernameInput" type="text" placeholder="Enter username" class="bg-gray-800 text-white border border-gray-700 p-2 w-full rounded-lg focus:outline-none focus:ring-2 focus:ring-gray-500 shadow-md" />
+        </div>
+        <button type="submit" class="bg-blue-600 text-white p-2 rounded-lg ml-2 hover:bg-blue-500 transition-colors shadow-md">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-4.35-4.35M16.35 10.65a5.35 5.35 0 11-10.7 0 5.35 5.35 0 0110.7 0z">
+            </path>
+          </svg>
+        </button>
+      </form>
+    </main>
+    <script>
+      document.getElementById(&#39;searchForm&#39;).addEventListener(&#39;submit&#39;, function(event) {
+            event.preventDefault();
+            var username = document.getElementById(&#39;usernameInput&#39;).value;
+            if (username) {
+                window.location.href = &#39;/search/&#39; + encodeURIComponent(username);
+            }
+        });
+    </script>
+    <script>
+      (function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement(&#39;script&#39;);d.innerHTML=&#34;window.__CF$cv$params={r:&#39;9e090fe65bddb35c&#39;,t:&#39;MTc3NDIyMzA0Mw==&#39;};var a=document.createElement(&#39;script&#39;);a.src=&#39;/cdn-cgi/challenge-platform/scripts/jsd/main.js&#39;;document.getElementsByTagName(&#39;head&#39;)[0].appendChild(a);&#34;;b.getElementsByTagName(&#39;head&#39;)[0].appendChild(d)}}if(document.body){var a=document.createElement(&#39;iframe&#39;);a.height=1;a.width=1;a.style.position=&#39;absolute&#39;;a.style.top=0;a.style.left=0;a.style.border=&#39;none&#39;;a.style.visibility=&#39;hidden&#39;;document.body.appendChild(a);if(&#39;loading&#39;!==document.readyState)c();else if(window.addEventListener)document.addEventListener(&#39;DOMContentLoaded&#39;,c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);&#39;loading&#39;!==document.readyState&amp;&amp;(document.onreadystatechange=e,c())}}}})();
+    </script>
+  </body>
+</html>
